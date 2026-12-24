@@ -1,0 +1,4 @@
+#!/bin/sh
+# history-condom CLI + MCP server entrypoint
+HERE="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+PYTHONPATH="$HERE${PYTHONPATH:+:$PYTHONPATH}" exec /usr/bin/python3 -m history_condom.cli "$@"
