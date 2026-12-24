@@ -1,0 +1,7 @@
+[Unit]
+Description=history-condom incremental history ingest
+
+[Service]
+Type=oneshot
+Environment=PYTHONPATH=/home/roni/Roni_workspace/infra/condoms/history-condom
+ExecStart=/usr/bin/python3 -m history_condom.cli ingest
